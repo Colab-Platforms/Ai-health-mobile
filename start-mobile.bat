@@ -1,0 +1,9 @@
+@echo off
+echo Starting AI Health App Mobile...
+echo.
+cd mobile
+echo Installing dependencies if needed...
+call npm install
+echo.
+echo Starting Expo...
+call npm start
